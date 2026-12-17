@@ -1,0 +1,6 @@
+[BUILDER make.fun e1 — One Reply That Ends Any Group Chat]
+Builder, JANGAN bundle/submit. Slug: u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26. Verifikasi API competition brief/gate, requirements, entry-fee, quota(0; berbayar/sosial→stop), leaderboard zona+klaster via node ~/workspace/makefun/makefun-api.mjs GET.
+6+ draf sudut berbeda, rank-drafts.py, terkuat+paling beda klaster.
+Kit FRESH https://make.fun/c/<slug>/kit → ~/workspace/makefun/groupreply-e1-<rand4>-kitdl, init ~/workspace/makefun/groupreply-e1-<rand4>. Flag→karantina rebuild nol direktori+repo.
+main.py stdlib entry.txt exact $MAKEFUN_OUTPUT_DIR. Tulis→jalanin→EDIT→jalanin→commit. README 3 badge LIVE slug ter-link bounty, prompt.txt, repo publik baru shincanx/<unik>, gh-flow push/about/verify, guard PASS. GitHub secondary rate limit: tunggu/retry beberapa menit, jangan abandon; kalau tetap tertahan laporkan handoff lengkap + status repo.
+Handoff judul/teks+karakter/workdir/kitdir/repo/commit/ranking/zona/quota/guard/karantina.
